@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  origin: MyString
+  destination: MyString
+  departure_date: 2026-01-21
+  return_date: 2026-01-21
+  passengers: 1
+  cabin_class: MyString
+
+two:
+  origin: MyString
+  destination: MyString
+  departure_date: 2026-01-21
+  return_date: 2026-01-21
+  passengers: 1
+  cabin_class: MyString

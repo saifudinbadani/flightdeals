@@ -1,0 +1,33 @@
+<%= form_with model: airline, class: "space-y-4" do |form| %>
+
+  <% if airline.errors.any? %>
+    <div class="bg-red-100 text-red-700 p-4 rounded">
+      <h2 class="font-bold">Please fix the following errors:</h2>
+      <ul class="list-disc ml-5">
+        <% airline.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :name, class: "block font-medium mb-1" %>
+    <%= form.text_field :name,
+        class: "w-full border border-gray-300 rounded px-3 py-2",
+        placeholder: "e.g., Delta Air Lines" %>
+  </div>
+
+  <div>
+    <%= form.label :code, "Airline Code (2 letters)", class: "block font-medium mb-1" %>
+    <%= form.text_field :code,
+        class: "w-full border border-gray-300 rounded px-3 py-2",
+        placeholder: "e.g., DL",
+        maxlength: 2 %>
+  </div>
+
+  <div>
+    <%= form.submit class: "bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 cursor-pointer" %>
+  </div>
+
+<% end %>

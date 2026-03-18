@@ -1,0 +1,9 @@
+<div class="max-w-lg mx-auto">
+  <h1 class="text-3xl font-bold mb-6">New Flight Deal</h1>
+
+  <%= render "form", deal: @deal %>
+
+  <p class="mt-4">
+    <%= link_to "← Back to deals", deals_path, class: "text-blue-600 hover:underline" %>
+  </p>
+</div>
